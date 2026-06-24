@@ -57,7 +57,7 @@ class SpravceKontaktu():
         self.id=0
         self.kontakty=[]
         self.dalsi_id=1
-        self.id=max(for id in self.kontakty)+1
+        
 
     def new_kontakt(self,jmeno,email,telef):
         Kontakt=kontakt(jmeno,email,telef)
